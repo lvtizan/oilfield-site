@@ -15,7 +15,7 @@
 
   /* ===== Google Analytics 4 (GA4) — 全站访问统计 ===== */
   (function () {
-    var GA_ID = 'G-51YSCD5LQD';
+    var GA_ID = 'G-N2XKV7GGRV';
     if (window.__ga4) return; window.__ga4 = 1;
     var s = document.createElement('script'); s.async = true;
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;

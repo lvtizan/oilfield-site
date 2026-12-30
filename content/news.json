@@ -2,6 +2,40 @@
   "_comment": "新闻唯一数据源。改完跑 `node tools/build-news.mjs` 生成详情页、列表页与首页最新三条。body 为「一图一段」的组数组,顺序即页面顺序;图或文可缺其一。语言缺省回落 en。",
   "items": [
     {
+      "date": "2026-12",
+      "category": "case",
+      "cover": "assets/img/news/belaz-ktta19/ktta19-01.jpg",
+      "title": {
+        "zh": "交付 13 台 KTTA19-C700 发动机至 BELAZ(别拉斯) 7555B 矿用自卸车",
+        "en": "Delivery 13 units of KTTA19-C700 to BELAZ for 7555B dump truck",
+        "ru": "Поставка 13 двигателей KTTA19-C700 для самосвалов БЕЛАЗ-7555B"
+      },
+      "summary": {
+        "zh": "13 台 KTTA19-C700(19L / 700 hp)柴油发动机完工发运 BELAZ,为 7555B 矿用自卸车提供配套动力。",
+        "en": "13 units of KTTA19-C700 (19L / 700 hp) diesel engines completed and shipped to BELAZ as matched power for the 7555B mining dump truck.",
+        "ru": "13 дизельных двигателей KTTA19-C700 (19 л / 700 л.с.) изготовлены и отгружены БЕЛАЗ в качестве комплектной силовой установки для карьерных самосвалов 7555B."
+      },
+      "slug": "2026-12-belaz-ktta19-c700-engines",
+      "body": [
+        {
+          "image": "assets/img/news/belaz-ktta19/ktta19-01.jpg",
+          "text": {
+            "zh": "本批 13 台 KTTA19-C700 柴油发动机现已完工并完成出厂前整备,将发运至 BELAZ(别拉斯),为 7555B 矿用自卸车提供配套动力。KTTA19-C700 排量 19 升、额定功率 700 马力、峰值扭矩 2013 lb-ft,面向高负荷矿山连续运转工况打造。",
+            "en": "This batch of 13 units of KTTA19-C700 diesel engines has been completed and prepared for dispatch to BELAZ as matched power for the 7555B mining dump truck. Rated at 700 hp and 2,013 lb-ft peak torque from a 19-liter displacement, the KTTA19-C700 is built for continuous heavy-duty mining operation.",
+            "ru": "Партия из 13 дизельных двигателей KTTA19-C700 готова к отгрузке на БЕЛАЗ в качестве комплектной силовой установки для карьерных самосвалов 7555B. Двигатель рабочим объёмом 19 л, мощностью 700 л.с. и крутящим моментом 2013 фунт-футов рассчитан на непрерывную работу под высокой нагрузкой в карьерных условиях."
+          }
+        },
+        {
+          "image": "assets/img/news/belaz-ktta19/ktta19-02.jpg",
+          "text": {
+            "zh": "全部机组已按出口运输标准装入定制重型木箱,并完成平板车集中装车固定,启程发运至 BELAZ,延续双方在矿用重型自卸车动力配套领域的稳定合作。",
+            "en": "All units have been packed into heavy-duty export wooden cases and loaded onto flatbed transport for shipment to BELAZ, continuing our steady cooperation in mining haul-truck power supply.",
+            "ru": "Все агрегаты упакованы в усиленные экспортные деревянные ящики и погружены на платформу для отправки на БЕЛАЗ в продолжение нашего стабильного сотрудничества по поставкам силовых установок для карьерных самосвалов."
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-07",
       "category": "case",
       "cover": "assets/img/news/belaz/belaz-01.jpg",

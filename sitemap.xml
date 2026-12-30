@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kst-power.com/</loc><lastmod>2026-07-23</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://kst-power.com/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://kst-power.com/generators.html</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://kst-power.com/engines.html</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://kst-power.com/oilfield.html</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://kst-power.com/special.html</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://kst-power.com/news.html</loc><lastmod>2026-07-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kst-power.com/news.html</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://kst-power.com/about.html</loc><lastmod>2026-07-23</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://kst-power.com/service.html</loc><lastmod>2026-07-23</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://kst-power.com/news/2024-03-cippe-2024-beijing.html</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -15,4 +15,7 @@
   <url><loc>https://kst-power.com/news/2024-12-central-asia-mine-mobile.html</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://kst-power.com/news/2025-03-middle-east-oilfield-6.html</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://kst-power.com/news/2025-05-25th-china-intl-petroleum.html</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://kst-power.com/news/2025-09-kazan-oil-gas-chemistry.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://kst-power.com/news/2026-07-belaz-qsk60-engines.html</loc><lastmod>2026-07-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://kst-power.com/news/2026-12-belaz-ktta19-c700-engines.html</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
