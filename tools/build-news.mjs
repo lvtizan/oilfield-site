@@ -124,7 +124,7 @@ function detailPage(item, prev, next) {
   <link rel="stylesheet" href="../assets/fonts/fonts.css" />
   <link rel="stylesheet" href="../assets/css/styles.css?v=20260719-news" />
   <script>(function(){try{var l=localStorage.getItem('kst-lang');if(l==='en'||l==='ru'||l==='zh'){document.documentElement.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='zh'?'zh-CN':l);}}catch(e){}})();</script>
-  <script src="../assets/js/brand.js?v=ga4-20261022"></script>
+  <script src="../assets/js/brand.js?v=20261230-contact"></script>
 </head>
 <body class="generator-page">
   <a class="skip-link" href="#main"><span class="zh">跳到主要内容</span><span class="en">Skip to content</span><span class="ru">Перейти к содержанию</span></a>

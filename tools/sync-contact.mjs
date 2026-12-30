@@ -32,8 +32,9 @@ function syncHtml(src) {
   // 1) mailto: 链接(保留 ?subject= 等查询串)
   out = out.replace(new RegExp(`mailto:${EMAIL.source}`, 'g'), `mailto:${cfg.email}`);
 
-  // 2) JSON-LD 结构化数据里的 contactPoint.email —— 抓取方读的就是这里
+  // 2) JSON-LD 结构化数据里的 contactPoint.email / telephone —— 抓取方读的就是这里
   out = out.replace(new RegExp(`("email"\\s*:\\s*")${EMAIL.source}(")`, 'g'), `$1${cfg.email}$2`);
+  out = out.replace(/("telephone"\s*:\s*")[^"]*(")/g, `$1${cfg.phone}$2`);
 
   // 3) 带 data-kst 标记的元素:静态值与 brand.js 运行时填充保持一致
   out = out.replace(
